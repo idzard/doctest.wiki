@@ -6,4 +6,13 @@ Welcome to the doctest wiki!
 
 !!!tip INFO Lorem Ipsum filler text !!!
 
+
+| :warning: WARNING: be careful to baz the quux before initializing the retro encabulator! |
+| --- |
+
+| :memo: Note:  |
+| --- |
+| be careful to baz the quux before initializing the retro encabulator!|
+
+
 Jump to [another page](this-is-page-two)
