@@ -11,7 +11,7 @@ Welcome to the doctest wiki!
 | --- |
 
 | :memo: Note:  |
-| --- |
+| :--- |
 | be careful to baz the quux before initializing the retro encabulator!|
 
 
