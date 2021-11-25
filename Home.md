@@ -1,7 +1,7 @@
 Welcome to the doctest wiki!
 
-> **⚠ WARNING: Aliens are coming.**  
-> A description of the colour, smell and dangerous behaviour of the aliens.
+> **⚠ WARNING: this is a warning.**  
+> A description of the warning lorem ipsum lalalala.
 
 
 !!!tip INFO Lorem Ipsum filler text !!!
